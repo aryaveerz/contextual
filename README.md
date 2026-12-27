@@ -2,7 +2,7 @@
 
 **Bitemporal graph audit defense and retrospective incident investigation engine built on FalkorDB.**
 
-[![WeMakeDevs × FalkorDB Graph Hacks • Top 50](https://img.shields.io/badge/%F0%9F%8F%86_TOP_50-WeMakeDevs_%C3%97_FalkorDB_Graph_Hacks?style=flat&labelColor=263238&color=4F8A8B)](https://www.wemakedevs.org/hackathons/falkordb/projects)
+[![WeMakeDevs × FalkorDB Graph Hacks • Top 50](https://img.shields.io/static/v1?label=WeMakeDevs%20%C3%97%20FalkorDB%20Graph%20Hacks&message=%E2%80%A2%20Top%2050&labelColor=263238&color=4F8A8B&style=flat)](https://www.wemakedevs.org/hackathons/falkordb/projects)
 [![Python](https://img.shields.io/badge/python-3.11+-007ACC?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![FalkorDB](https://img.shields.io/badge/FalkorDB-GraphBLAS-E03C31?style=flat-square&logo=redis&logoColor=white)](https://www.falkordb.com/)
 [![React](https://img.shields.io/badge/React-19-00D8FF?style=flat-square&logo=react&logoColor=white)](https://react.dev/)
